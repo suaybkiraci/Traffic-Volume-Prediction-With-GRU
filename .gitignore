@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+gru_model.pth
+Metro_Interstate_Traffic_Volume.csv
+X_train.npy
+y_train.npy
+X_test.npy
+y_test.npy
+scaler_X.save
+scaler_y.save
+gru_model.pth
